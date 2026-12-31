@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Nusrat Foundation Homepage</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
+<div class="topbar"><div class="wrap">
+  <div class="tb-l"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5B700" stroke-width="2.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:info@alnusrat.org">info@alnusrat.org</a></span></div>
+  <div class="tb-r"><span>Registered Charity - Serving Humanity since 2004</span><span class="soc"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">in</a><a href="#" aria-label="YouTube">▶</a></span></div>
+</div></div>
+
+<header id="siteHeader">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Al Nusrat Foundation home">
+      <img src="images/logo.png" alt="Al Nusrat Foundation (ANF) logo">
+      <span><b>AL NUSRAT FOUNDATION</b><small>Serving Humanity</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="mainnav" id="mainnav" aria-label="Main">
+      <a href="#" aria-current="page">Home</a>
+      <a href="#about">Who We Are</a>
+      <a href="#work">What We Do</a>
+      <a href="#volunteer">Volunteers</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red header-donate" href="#" style="padding:11px 22px">Donate</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="slider" id="slider" aria-roledescription="carousel" aria-label="Our work">
+    <div class="slide is-on" data-i="0">
+      <img src="images/smiling-girl-at-her-school-desk.jpg" alt="Smiling girl at her school desk" style="object-position:70% center">
+      <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
+      <div class="slide-txt">
+        <span class="tag">Children first</span>
+        <h1>Every child deserves <em>a happy, healthy start.</em></h1>
+        <p>We give children nutritious meals, health check-ups and a safe place to learn and grow.</p>
+        <div class="slide-btns"><a class="btn btn-red" href="#">Donate now</a><a class="btn btn-ghost" href="#">Read more</a></div>
+      </div>
+    </div>
+    <div class="slide" data-i="1">
+      <img src="images/girls-writing-in-their-notebooks-in-class.jpg" alt="Girls writing in their notebooks in class" style="object-position:75% center">
+      <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
+      <div class="slide-txt">
+        <span class="tag">Education</span>
+        <h1>Keep a child in school. <em>Change a future.</em></h1>
+        <p>Scholarships, books and uniforms help thousands of children, especially girls, continue their studies.</p>
+        <div class="slide-btns"><a class="btn btn-sun" href="#">Sponsor a child</a><a class="btn btn-ghost" href="#">Read more</a></div>
+      </div>
+    </div>
+    <div class="slide" data-i="2">
+      <img src="images/teacher-helping-a-group-of-children-with-their-work.jpg" alt="Teacher helping a group of children with their work" style="object-position:70% center">
+      <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
+      <div class="slide-txt">
+        <span class="tag">Learning circles</span>
+        <h1>Help a child learn to <em>read, write and dream.</em></h1>
+        <p>Our weekend learning circles give children extra help with reading, maths and homework.</p>
+        <div class="slide-btns"><a class="btn btn-red" href="#">Teach with us</a><a class="btn btn-ghost" href="#">Read more</a></div>
+      </div>
+    </div>
+    <div class="slide" data-i="3">
+      <img src="images/teacher-with-young-children-in-a-bright-classroom.jpg" alt="Teacher with young children in a bright classroom" style="object-position:62% center">
+      <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
+      <div class="slide-txt">
+        <span class="tag">Give hope</span>
+        <h1>Your gift brings <em>smiles to little faces.</em></h1>
+        <p>Just $25 a month gives a child school supplies, a warm meal and the care they need.</p>
+        <div class="slide-btns"><a class="btn btn-sun" href="#">Give today</a><a class="btn btn-ghost" href="#">Read more</a></div>
+      </div>
+    </div>
+    <button class="sl-arrow prev" id="slPrev" aria-label="Previous slide"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="sl-arrow next" id="slNext" aria-label="Next slide"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="sl-dots" id="slDots"><button class="on" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button><button aria-label="Slide 4"></button></div>
+    <div class="sl-progress"><i id="slBar"></i></div>
+  </section>
+
+  <div class="quick-stats">
+    <div class="wrap qs-grid">
+      <div class="qs"><span class="qs-ic red"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.5 12 21 12 21z"/></svg></span><span><b class="count" data-to="329">329</b><small>Projects Completed</small></span></div>
+      <div class="qs"><span class="qs-ic sun"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A2B3C" stroke-width="2"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2"/><path d="M8 8h6"/></svg></span><span><b class="count" data-to="32">32</b><small>Countries Served</small></span></div>
+      <div class="qs"><span class="qs-ic blue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></span><span><b class="count" data-to="900" data-suffix="+">900+</b><small>volunteers</small></span></div>
+      <a class="btn btn-red qs-btn" href="#">Donate today</a>
+    </div>
+  </div>
+
+  <div class="ribbon-wrap"><div class="ribbon" role="region" aria-label="Focus areas: Food Security, Global Health, Education, Water For Life, Disaster Relief, Refugee &amp; Asylum, Social Justice, Environment">
+    <div class="track">
+      <span>Food Security</span><span>Global Health</span><span>Education</span><span>Water For Life</span><span>Disaster Relief</span><span>Refugee &amp; Asylum</span><span>Social Justice</span><span>Environment</span>
+      <span>Food Security</span><span>Global Health</span><span>Education</span><span>Water For Life</span><span>Disaster Relief</span><span>Refugee &amp; Asylum</span><span>Social Justice</span><span>Environment</span>
+    </div>
+  </div></div>
+
+  <section class="help" id="help">
+    <div class="wrap help-grid">
+      <article class="help-card feature reveal">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.5 12 21 12 21z"/></svg></div>
+        <h3>Donate</h3>
+        <p>A monthly gift of any size funds medicines, school fees and relief kits where they are needed most.</p>
+        <div class="amounts" role="group" aria-label="Choose an amount">
+          <button type="button" aria-pressed="false">$10</button><button type="button" aria-pressed="true">$25</button><button type="button" aria-pressed="false">$50</button><button type="button" aria-pressed="false">Other</button>
+        </div>
+        <a class="link" href="#">Make a donation</a>
+      </article>
+      <article class="help-card reveal">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0072BF" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div>
+        <h3>Volunteer</h3>
+        <p>Be the reason someone smiles—volunteer today and change a life.</p>
+        <a class="link" href="#">Become a volunteer</a>
+      </article>
+      <article class="help-card reveal">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0072BF" stroke-width="2"><path d="M3 12l4-4 4 3 3-3 7 6"/><path d="M3 12l6 6 3-2 3 2 6-4"/></svg></div>
+        <h3>Partner</h3>
+        <p>Our goals are being supported by both individual supporters and world-renowned businesses. Companies, hospitals, and schools can co-run programmes or sponsor the cause.</p>
+        <a class="link" href="#">Talk to our team</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap about">
+      <div class="about-photos reveal">
+        <div class="photo"><img src="images/al-nusrat-doctor-speaking-with-an-elderly-woman.jpg" alt="Al Nusrat doctor speaking with an elderly woman"><span class="cap">Community visit</span></div>
+        <div class="photo"><img src="images/doctor-caring-for-a-patient.jpg" alt="Doctor caring for a patient"><span class="cap">Home care</span></div>
+        <div class="badge">
+          <svg viewBox="0 0 118 118" aria-hidden="true"><defs><path id="circ" d="M59 59 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs><text font-size="9.5" font-weight="700" fill="#E11D3C" letter-spacing="2.4"><textPath href="#circ">SERVING COMMUNITIES · WITH CARE · </textPath></text></svg>
+          <div><b>22</b><small>YEARS</small></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="kicker">About us</span>
+        <h2 class="title about-title">Together for Humanity. Together for a Better Tomorrow.</h2>
+        <p class="about-sub">Compassion in Action. Hope for Every Life.</p>
+        <p>At <strong>AL NUSRAT FOUNDATION</strong>, we believe that every human being deserves a life of dignity, opportunity, safety, and hope — regardless of where they live, who they are, or the challenges they face.</p>
+        <p>We are a Canada-based, federally incorporated nonprofit organization driven by a simple but powerful purpose: <strong>to help people in need, uplift vulnerable communities, and create lasting positive change.</strong></p>
+        <ul class="values"><li>Compassion</li><li>Dignity</li><li>Transparency</li><li>Community-led</li></ul>
+        <a class="btn btn-soft" href="#">Read more about us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="impact" aria-label="Our impact">
+    <div class="wrap">
+      <div class="reveal"><b class="count" data-to="48">48</b><span>free medical camps this year</span></div>
+      <div class="reveal"><b class="count" data-to="3200">3,200</b><span>children kept in school</span></div>
+      <div class="reveal"><b class="count" data-to="650">650</b><span>women trained to earn an income</span></div>
+      <div class="reveal"><b class="count" data-to="900" data-suffix="+">900+</b><span>active volunteers</span></div>
+    </div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="prog-head reveal">
+        <div><span class="kicker">Our work</span><h2 class="title">Where your support goes</h2><p class="intro">Four programmes that meet families where they are.</p></div>
+        <a class="link" href="#">Explore all programmes</a>
+      </div>
+      <div class="prog">
+        <article class="reveal"><div class="photo"><img src="images/doctor-checking-a-boy-s-health.jpg" alt="Doctor checking a boy's health"></div><div class="body"><span class="num">PROGRAMME 01</span><h3>Community health</h3><p>Free check-ups, maternal care, medicines and screenings in underserved areas.</p><a class="link" href="#">Read more</a></div></article>
+        <article class="reveal"><div class="photo"><img src="images/smiling-girl-at-her-school-desk.jpg" alt="Children learning in a classroom"></div><div class="body"><span class="num">PROGRAMME 02</span><h3>Education for every child</h3><p>Scholarships, school supplies and tutoring with a focus on keeping girls in school.</p><a class="link" href="#">Read more</a></div></article>
+        <article class="reveal"><div class="photo"><img src="images/women-in-a-counselling-session.jpg" alt="Women in a counselling session"></div><div class="body"><span class="num">PROGRAMME 03</span><h3>Women’s livelihoods</h3><p>Vocational training, digital skills and small grants for women-led businesses.</p><a class="link" href="#">Read more</a></div></article>
+        <article class="reveal"><div class="photo"><img src="images/happy-group-of-children.jpg" alt="Happy group of children"></div><div class="body"><span class="num">PROGRAMME 04</span><h3>Emergency relief</h3><p>Rapid food, water and shelter support when disasters reach the communities we serve.</p><a class="link" href="#">Read more</a></div></article>
+      </div>
+      <div class="campaign reveal">
+        <div><span class="kicker">Live appeal</span><h3 style="margin-top:10px">Winter Health Drive 2026</h3><small>Medicines and warm clothing for 2,000 families</small></div>
+        <div><div class="bar"><i></i></div><div class="bar-meta"><span><b>$34,000</b> raised</span><span>68% of $50,000</span></div></div>
+        <a class="btn btn-primary" href="#">Support the drive</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="story reveal">
+      <div class="photo"><img src="images/portrait-of-the-founder-placeholder.jpg" alt="Portrait of the founder (placeholder)"></div>
+      <div>
+        <span class="kicker">From our founder</span>
+        <blockquote>“I started Al Nusrat Foundation because I saw mothers walk for hours to find a doctor. Today our doctors walk to them.”</blockquote>
+        <cite><b>[Founder Name]</b> · Founder &amp; Chairperson</cite>
+        <a class="btn btn-primary" href="#">Read her full story</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="volunteer">
+    <div class="wrap vol">
+      <div class="reveal">
+        <span class="kicker">Volunteers</span>
+        <h2 class="title">The heart of Al Nusrat is its people</h2>
+        <p class="intro">Our volunteers run camps, teach classes and raise funds. Pick the role that fits your time and skills.</p>
+        <div class="roles">
+          <div class="role"><b>Medical camps</b><small>Doctors, nurses, pharmacists</small></div>
+          <div class="role"><b>Teaching</b><small>Weekend tutors and mentors</small></div>
+          <div class="role"><b>Events &amp; fundraising</b><small>Organisers and ambassadors</small></div>
+          <div class="role"><b>Remote skills</b><small>Design, writing, IT</small></div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#">Join as a volunteer</a>
+          <a class="btn btn-soft" href="#">Meet the team</a>
+        </div>
+      </div>
+      <div class="vol-faces reveal">
+        <div class="photo"><img src="images/volunteers-studying-together.jpg" alt="Volunteers studying together"></div>
+        <div class="photo"><img src="images/volunteers-walking-on-campus.jpg" alt="Volunteers walking on campus"></div>
+        <div class="photo"><img src="images/volunteer-group.jpg" alt="Volunteer group"></div>
+        <div class="photo"><img src="images/volunteers-smiling.jpg" alt="Volunteers smiling"></div>
+        <div class="photo"><img src="images/young-volunteers-outdoors.jpg" alt="Young volunteers outdoors"></div>
+        <div class="photo"><img src="images/volunteer-reading.jpg" alt="Volunteer reading"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta reveal" id="ctaBand">
+      <img src="images/donate-banner.jpg" alt="" id="ctaImg">
+      <div>
+        <span class="kicker">Make a difference today</span>
+        <h2 style="margin-top:14px">$25 gives a mother and child a full health check-up.</h2>
+        <p>Your gift goes straight to the field: doctors, medicines and follow-up care.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="#">Donate now</a><a class="btn btn-soft" href="#">See where it goes</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <div class="prog-head reveal" style="margin-bottom:0">
+        <div><span class="kicker">Gallery</span><h2 class="title">Moments that matter</h2></div>
+        <a class="link" href="#">View full gallery</a>
+      </div>
+      <div class="gal reveal">
+        <div class="photo g1"><img src="images/teacher-helping-a-group-of-children-with-their-work.jpg" alt="Teacher with children"><span class="cap">Learning centre, [Location]</span></div>
+        <div class="photo g2"><img src="images/graduation-day.jpg" alt="Graduation day"><span class="cap">Scholarship graduates</span></div>
+        <div class="photo g3"><img src="images/hospital-corridor.jpg" alt="Hospital corridor"><span class="cap">Partner hospital</span></div>
+        <div class="photo g4"><img src="images/student-in-a-library.jpg" alt="Student in a library"><span class="cap">Library day</span></div>
+        <div class="photo g5"><img src="images/volunteer-doctor.jpg" alt="Volunteer doctor"><span class="cap">Our doctors</span></div>
+        <div class="photo g6"><img src="images/women-at-a-clinic.jpg" alt="Women at a clinic"><span class="cap">Women’s clinic</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="news" style="padding-top:0">
+    <div class="wrap">
+      <div class="prog-head reveal" style="margin-bottom:0">
+        <div><span class="kicker">News &amp; stories</span><h2 class="title">Latest from the field</h2></div>
+        <a class="link" href="#">All news</a>
+      </div>
+      <div class="news">
+        <article class="lead reveal"><div class="photo"><img src="images/doctor-with-a-patient-during-the-winter-drive.jpg" alt="Doctor with a patient during the winter drive"></div><div class="body"><time datetime="2026-10-21">21 Oct 2026</time><h3>Winter health drive reaches 1,200 families</h3><p>Our medical teams delivered check-ups, vaccinations and warm clothing across [number] villages ahead of the cold season.</p><a class="link" href="#">Read more</a></div></article>
+        <div class="side">
+          <article class="item reveal"><div class="photo"><img src="images/scholarship-students.jpg" alt="Scholarship students"></div><div><time datetime="2026-09-30">30 Sep 2026</time><h3>150 girls enrolled through our new scholarship fund</h3><a class="link" href="#" style="margin-top:8px">Read more</a></div></article>
+          <article class="item reveal"><div class="photo"><img src="images/nurse-at-a-clinic.jpg" alt="Nurse at a clinic"></div><div><time datetime="2026-09-02">2 Sep 2026</time><h3>New mother-and-baby clinic opens in [Location]</h3><a class="link" href="#" style="margin-top:8px">Read more</a></div></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact">
+    <div class="contact reveal">
+      <div>
+        <span class="kicker">Contact</span>
+        <h2 class="title">Let’s work together</h2>
+        <p class="intro">Have a question about donating, volunteering or partnering? We reply within two working days.</p>
+        <div class="info">
+          <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0072BF" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><b>Office</b>[Street address], [City], [Country]</span></div>
+          <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0072BF" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><b>Email</b><a href="mailto:info@alnusrat.org">info@alnusrat.org</a></span></div>
+        </div>
+      </div>
+      <form id="contactForm" novalidate>
+        <div><label for="cName">Your name</label><input id="cName" required></div>
+        <div><label for="cEmail">Email</label><input id="cEmail" type="email" required></div>
+        <div class="full"><label for="cTopic">How would you like to help?</label><select id="cTopic"><option>Donate</option><option>Volunteer</option><option>Partner</option><option>Other question</option></select></div>
+        <div class="full"><label for="cMsg">Message</label><textarea id="cMsg"></textarea></div>
+        <div class="full"><button class="btn btn-primary" type="submit">Send message</button></div>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="fbrand"><img src="images/logo-footer.png" alt=""><b>AL NUSRAT FOUNDATION</b></div>
+        <p class="fabout"><strong>AL NUSRAT FOUNDATION</strong>: Every human being deserves a life of dignity, opportunity, safety, and hope — regardless of where they live, who they are, or the challenges they face.</p>
+      </div>
+      <div><h4>About</h4><ul><li><a href="#">Our story</a></li><li><a href="#">Programmes</a></li><li><a href="#">News</a></li><li><a href="#">Gallery</a></li></ul></div>
+      <div><h4>Get involved</h4><ul><li><a href="#">Donate</a></li><li><a href="#">Volunteer</a></li><li><a href="#">Partner</a></li><li><a href="#">Contact</a></li></ul></div>
+      <div><h4>Follow us</h4><ul><li><a href="#">Facebook</a></li><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">YouTube</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Al Nusrat Foundation</span><span>Privacy policy · Terms · Annual reports</span></div>
+  </div>
+</footer>
+<a href="#top" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
